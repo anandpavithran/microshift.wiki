@@ -36,6 +36,7 @@ https://console.redhat.com/openshift/create/local
 **[student@servera ~]$ chmod 600 /etc/crio/openshift-pull-secret**<br />
 <br />
 ### Configure LVM<br />
+<br />
 **[student@servera ~]$ sudo fdisk -l**<br />
 <br />
 **[student@servera ~]$ pvcreate /dev/vd{b,c,d}**<br />
@@ -49,6 +50,10 @@ https://console.redhat.com/openshift/create/local
 https://github.com/anandpavithran/microshift/blob/main/lvmd.yaml<br />
 <br />
 **[student@servera ~]$ vi /etc/microshift/lvmd.yaml**<br />
+<br />
+### Disable the firewalld as it is the lab environment. <br />
+<br />
+**[student@servera ~]$ sudo systemctl disable firewalld --now**<br />
 <br />
 ### Start and enable microshift <br />
 <br />
