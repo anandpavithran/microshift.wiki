@@ -1,31 +1,30 @@
 ### Step-1
 Access the RH134 Workstation.
 ### Step-2
-Open firefox and download the file (microshiftrepo.tar) from the following link
-https://drive.google.com/file/d/1k3fODGbKbrzkgf_i7jQy8hkeEc6LJCol/view?usp=sharing
+Open firefox and download the file (microshiftrepo.tar) from the following link  <br />https://drive.google.com/file/d/1k3fODGbKbrzkgf_i7jQy8hkeEc6LJCol/view?usp=sharing 
 ### Step-3
-Copy the file to servera machine
+Copy the file to servera machine <br />
 scp /home/student/Download/microshiftrepo.tar student@servera:
 ### Step-4
-From workstation, access servera as student user
+From workstation, access servera as student user <br />
 ssh student@servera
 ### Step-5
-From terminal of servera list the files
+From terminal of servera list the files <br />
 ls 
 ### Step-6
-Extract the packages required for installation
+Extract the packages required for installation <br />
 tar -xvf microshiftrepo.tar
 ### Step-7
-Switch to package directory
+Switch to package directory <br />
 cd /home/student/root/microshiftrepo
 ### Step-8
-Install the required packages.
+Install the required packages. <br />
 sudo dnf install * -y
 ### Step-9
-Download pullsecret from following url using the webbrowser
+Download pullsecret from following url using the webbrowser <br />
 https://console.redhat.com/openshift/create/local
 ### Step-10
-cp openshift-pull-secret /etc/crio/openshift-pull-secret
+cp openshift-pull-secret /etc/crio/openshift-pull-secret <br />
    45  chown root:root /etc/crio/openshift-pull-secret
    46  chmod 600 /etc/crio/openshift-pull-secret
    47  cp lvmd.yaml /etc/microshift/
