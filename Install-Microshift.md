@@ -4,24 +4,24 @@ Access the RH134 Workstation.
 Open firefox and download the file (microshiftrepo.tar) from the following link  <br />https://drive.google.com/file/d/1k3fODGbKbrzkgf_i7jQy8hkeEc6LJCol/view?usp=sharing 
 ### Step-3
 Copy the file to servera machine <br />
-**scp /home/student/Download/microshiftrepo.tar student@servera:**
+**[student@workstation ~]$ scp /home/student/Download/microshiftrepo.tar student@servera:**
 ### Step-4
 From workstation, access servera as student user <br />
-**ssh student@servera**
+**[student@workstation ~]$ ssh student@servera**
 ### Step-5
 From terminal of servera list the files <br />
-**ls **
+**[student@servera ~]$ ls **
 ### Step-6
 Extract the packages required for installation <br />
-**tar -xvf microshiftrepo.tar**
+**[student@servera ~]$ tar -xvf microshiftrepo.tar**
 ### Step-7
 Switch to package directory <br />
-**cd /home/student/root/microshiftrepo**
+**[student@servera ~]$ cd /home/student/root/microshiftrepo**
 ### Step-8
 Install the required packages. <br />
-**sudo dnf install * -y**
+**[student@servera microshiftrepo]$ sudo dnf install * -y**
 ### Step-9
-Download pullsecret from following url using the webbrowser <br />
+Download pullsecret from workstation using the url below <br />
 https://console.redhat.com/openshift/create/local
 ### Step-10
 **cp openshift-pull-secret /etc/crio/openshift-pull-secret** <br />
