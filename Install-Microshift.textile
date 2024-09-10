@@ -34,25 +34,25 @@ https://console.redhat.com/openshift/create/local
 <br />
 ### Change the ownership and permission of pullsecret file
 <br />
-**[student@servera ~]$ chown root:root /etc/crio/openshift-pull-secret**<br />
+**[student@servera ~]$ sudo chown root:root /etc/crio/openshift-pull-secret**<br />
 <br />
-**[student@servera ~]$ chmod 600 /etc/crio/openshift-pull-secret**<br />
+**[student@servera ~]$ sudo chmod 600 /etc/crio/openshift-pull-secret**<br />
 <br />
 ### Configure LVM<br />
 <br />
 **[student@servera ~]$ sudo fdisk -l**<br />
 <br />
-**[student@servera ~]$ pvcreate /dev/vd{b,c,d}**<br />
+**[student@servera ~]$ sudo pvcreate /dev/vd{b,c,d}**<br />
 <br />
-**[student@servera ~]$ vgcreate vmdisk /dev/vd{b,c,d}**<br />
+**[student@servera ~]$ sudo vgcreate vmdisk /dev/vd{b,c,d}**<br />
 <br />
-**[student@servera ~]$ vgs**<br />
+**[student@servera ~]$ sudo vgs**<br />
 <br />
 ### Create a file for configuring lvm based permanent storage for microshift. Copy from <br /> 
 <br />
 https://github.com/anandpavithran/microshift/blob/main/lvmd.yaml<br />
 <br />
-**[student@servera ~]$ vi /etc/microshift/lvmd.yaml**<br />
+**[student@servera ~]$ sudo vi /etc/microshift/lvmd.yaml**<br />
 <br />
 ### Disable the firewalld as it is the lab environment. <br />
 <br />
