@@ -30,7 +30,7 @@ https://console.redhat.com/openshift/create/local
 <br />
 ### Copy the pullsecret 
 <br />
-**[student@workstation ~]$ scp /home/student/Downloads/pull-secret /etc/crio/openshift-pull-secret** <br />
+**[student@workstation ~]$ scp /home/student/Downloads/pull-secret root@servera:/etc/crio/openshift-pull-secret** <br />
 <br />
 ### Change the ownership and permission of pullsecret file
 <br />
