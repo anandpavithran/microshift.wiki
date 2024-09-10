@@ -46,7 +46,7 @@ https://console.redhat.com/openshift/create/local
 **[student@servera ~]$ vgs**<br />
 <br />
 ### Create a file for configuring lvm based permanent storage for microshift. Copy from <br /> 
-
+<br />
 https://github.com/anandpavithran/microshift/blob/main/lvmd.yaml<br />
 <br />
 **[student@servera ~]$ vi /etc/microshift/lvmd.yaml**<br />
