@@ -1,9 +1,13 @@
 ### Access the RH134 Workstation.<br /> 
+<br />
 ### Open firefox and download the file (microshiftrepo.tar) from the following link.  <br /> 
+<br />
 https://drive.google.com/file/d/1k3fODGbKbrzkgf_i7jQy8hkeEc6LJCol/view?usp=sharing <br /> 
+<br />
 ### Copy the file to servera machine <br />
 <br />
 **[student@workstation ~]$ scp /home/student/Download/microshiftrepo.tar student@servera:**
+<br />
 ### From workstation, access servera as student user <br />
 <br />
 **[student@workstation ~]$ ssh student@servera**
