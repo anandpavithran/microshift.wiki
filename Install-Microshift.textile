@@ -24,7 +24,7 @@ https://drive.google.com/file/d/1k3fODGbKbrzkgf_i7jQy8hkeEc6LJCol/view?usp=shari
 <br />
 **[student@servera microshiftrepo]$ sudo dnf install * -y <br />**
 **[student@servera microshiftrepo]$ cd**<br />
-### Download pullsecret from workstation using the url below using your redhat account <br />
+### Download pullsecret to workstation using RedHat account from the url below <br />
 https://console.redhat.com/openshift/create/local
 ### Copy the pullsecret 
 <br />
