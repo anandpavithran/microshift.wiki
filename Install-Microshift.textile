@@ -30,16 +30,29 @@ https://console.redhat.com/openshift/create/local
 **[student@servera ~]$ chown root:root /etc/crio/openshift-pull-secret**<br />
 <br />
 **[student@servera ~]$ chmod 600 /etc/crio/openshift-pull-secret**<br />
+<br />
 ### Configure LVM<br />
 **[student@servera ~]$ sudo fdisk -l**<br />
+<br />
 **[student@servera ~]$ pvcreate /dev/vd{b,c,d}**<br />
+<br />
 **[student@servera ~]$ vgcreate vmdisk /dev/vd{b,c,d}**<br />
+<br />
 **[student@servera ~]$ vgs**<br />
-### Create a file for configuring lvm based permanent storage for microshift.Copy from <br /> https://github.com/anandpavithran/microshift/blob/main/lvmd.yaml<br />
+<br />
+### Create a file for configuring lvm based permanent storage for microshift. Copy from <br /> 
+<br />
+https://github.com/anandpavithran/microshift/blob/main/lvmd.yaml<br />
+<br />
 **[student@servera ~]$ vi /etc/microshift/lvmd.yaml**<br />
+<br />
 ### Start and enable microshift <br />
+<br />
 **[student@servera ~]$ sudo systemctl enable microshift --now**<br />
 ### Configure access to Microshift <br />
+<br />
 **[student@servera ~]$ mkdir .kube**<br />
+<br />
 **[student@servera ~]$ sudo cp /var/lib/microshift/resources/kubeadmin/kubeconfig ~/.kube/config**<br />
+<br />
 **[student@servera ~]$ oc get pod -A**<br />
