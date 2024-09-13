@@ -1,7 +1,7 @@
 <br />
 ### Find out the IPADDRESS of router pod in openshift-ingress namespace. <br />
 <br />
-**[student@servera ~]$ oc get pod -o wide -n openshift-ingress<br />
+**[student@servera ~]$ oc get pod -o wide -n openshift-ingress**<br />
 <br />
 ### Install dnsmasq package for DNS support. <br />
 <br />
