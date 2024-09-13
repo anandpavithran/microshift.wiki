@@ -17,7 +17,7 @@ STEP-4 Start and enable the service. <br />
 <br />
 **[student@servera ~]$ sudo systemctl enable dnsmasq.service --now** **<br />
 <br />
-STEP-5 Add nameserver to /etc/resolv.conf(temporary in our case,if restarted again need to add) <br />
+STEP-5 Add nameserver to /etc/resolv.conf(temporary in this case,if restarted, need to add again) <br />
 <br />
 **[student@servera ~]$ sudo sed -i '1i nameserver 127.0.0.1' /etc/resolv.conf**<br />
 <br />
