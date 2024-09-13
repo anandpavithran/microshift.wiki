@@ -1,5 +1,5 @@
 <br />
-### Disable the firewalld as it is the lab environment. <br />
+### I. <br />
 <br />
 **[student@servera ~]$ sudo systemctl disable firewalld - -now**(two hyphens)<br />
 <br />
