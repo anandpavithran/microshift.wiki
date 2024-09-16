@@ -14,3 +14,7 @@ STEP-4 List pod IPADDRESS range. <br />
 <br />
 **[student@servera ~]$ oc get pod -A -o wide**<br />
 <br />
+STEP-5 List the node and its IPADDRESS range. <br />
+<br />
+**[student@servera ~]$ oc get node -o wide**<br />
+<br />
