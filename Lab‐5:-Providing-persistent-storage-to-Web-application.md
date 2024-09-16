@@ -10,7 +10,7 @@ STEP-3 Ensure that you are in test200 project/namespace.<br />
 <br />
 **[student@servera ~]$ oc project**<br />
 <br />
-STEP-4 Create a test1 deployment resource. <br />
+STEP-4 Create a test2 deployment resource. <br />
 <br />
 **[student@servera ~]$ oc create deployment test2 --image quay.io/anandpavithran/infosys:2.0**<br />
 <br />
@@ -30,7 +30,7 @@ STEP-7 Expose the application to the outside world and check the route resource.
 **[student@servera ~]$ oc expose svc test2**<br />
 <br />
 <br />
-**[student@servera ~]$ oc get all**<br />
+**[student@servera ~]$ oc get route**<br />
 <br />
 STEP-8 Test the application. <br />
 <br />
@@ -74,7 +74,7 @@ STEP-11 List volumegroup(vg),logicalvolume(lv),storageclass(sc),persistentvolume
 <br />
 STEP-12 Mount logical volume listed from previous command to /mnt and add index.html. <br />
 <br />
-**[student@servera ~]$ sudo mount /dev/vmdisk/REPLACE-NAME-OF-LV** /mnt<br />
+**[student@servera ~]$ sudo mount /dev/vmdisk/REPLACE-NAME-OF-LV /mnt**<br />
 <br />
 <br />
 **[student@servera ~]$ sudo echo "FROM LOGICAL VOLUME" > /mnt/index.html** <br />

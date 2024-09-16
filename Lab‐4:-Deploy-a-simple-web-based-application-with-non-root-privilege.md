@@ -30,7 +30,7 @@ STEP-7 Expose the application to the outside world and check the route resource.
 **[student@servera ~]$ oc expose svc test1**<br />
 <br />
 <br />
-**[student@servera ~]$ oc get all**<br />
+**[student@servera ~]$ oc get route**<br />
 <br />
 STEP-8 Test the application. <br />
 <br />
