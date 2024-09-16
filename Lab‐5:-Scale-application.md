@@ -8,7 +8,7 @@ STEP-2 Scale application. <br />
 <br />
 STEP-3 List resources created. <br />
 <br />
-**[student@servera ~]$ oc get pod -o wide **<br />
+**[student@servera ~]$ oc get pod**<br />
 <br />
 STEP-4 Delete the test100 project/namespace. <br />
 <br />
