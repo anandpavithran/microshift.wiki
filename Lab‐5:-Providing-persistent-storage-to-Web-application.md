@@ -83,7 +83,7 @@ STEP-13 Test the application. <br />
 <br />
 **[student@servera ~]$ curl http://test2-test200.apps.example.com**<br />
 <br />
-STEP-9 Delete test200 project/namespace. <br />
+STEP-14 Delete test200 project/namespace. <br />
 <br />
 **[student@servera ~]$ oc delete namespace test200**<br />
 <br />
