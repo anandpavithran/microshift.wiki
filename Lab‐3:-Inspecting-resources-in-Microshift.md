@@ -10,7 +10,7 @@ STEP-3 List the service IPADDRESS address range.<br />
 <br />
 **[student@servera ~]$ oc get svc -A**<br />
 <br />
-STEP-4 List pod IPADDRESS range . <br />
+STEP-4 List pod IPADDRESS range. <br />
 <br />
-**[student@servera ~]$ oc get pod -A -o wide **<br />
+**[student@servera ~]$ oc get pod -A -o wide**<br />
 <br />
