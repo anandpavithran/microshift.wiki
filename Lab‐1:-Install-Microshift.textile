@@ -6,7 +6,7 @@ https://drive.google.com/file/d/1k3fODGbKbrzkgf_i7jQy8hkeEc6LJCol/view?usp=shari
 <br />
 ### Copy the file to servera machine <br />
 <br />
-**[student@workstation ~]$ scp /home/student/Download/microshiftrepo.tar student@servera:**
+**[student@workstation ~]$ scp /home/student/Downloads/microshiftrepo.tar student@servera:**
 <br />
 ### From workstation, access servera as student user <br />
 <br />
