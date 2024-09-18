@@ -56,17 +56,17 @@ https://github.com/anandpavithran/microshift/blob/main/lvmd.yaml<br />
 <br />
 ### Disable the firewalld as it is the lab environment. <br />
 <br />
-**[student@servera ~]$ sudo systemctl disable firewalld **<br />
+**[student@servera ~]$ sudo systemctl disable firewalld**<br />
 <br />
 <br />
-**[student@servera ~]$ sudo systemctl stop firewalld **<br />
+**[student@servera ~]$ sudo systemctl stop firewalld**<br />
 <br />
 ### Start and enable microshift <br />
 <br />
-**[student@servera ~]$ sudo systemctl enable microshift **<br />
+**[student@servera ~]$ sudo systemctl enable microshift**<br />
 <br />
 <br />
-**[student@servera ~]$ sudo systemctl start microshift **<br />
+**[student@servera ~]$ sudo systemctl start microshift**<br />
 <br />
 ### Configure access to Microshift <br />
 <br />
