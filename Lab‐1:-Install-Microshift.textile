@@ -23,6 +23,8 @@ https://drive.google.com/file/d/1k3fODGbKbrzkgf_i7jQy8hkeEc6LJCol/view?usp=shari
 ### Install the required packages. <br />
 <br />
 **[student@servera microshiftrepo]$ sudo dnf install * -y <br />**
+<br />
+Note: If above command fails, try "sudo dnf install * -y - -skip-broken <br />
 **[student@servera microshiftrepo]$ cd**<br />
 <br />
 ### Download pullsecret to workstation using RedHat account from the url below <br />
