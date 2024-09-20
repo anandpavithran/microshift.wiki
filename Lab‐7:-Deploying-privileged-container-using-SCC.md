@@ -32,13 +32,16 @@ STEP-7 Take the backup of namespace test500 for comparing and delete the namespa
 <br />
 **[student@servera ~]$ oc delete namepspace test500**<br />
 <br />
-STEP-8 Create namespace test500 again.Download the file from https://github.com/anandpavithran/microshift/test500-project.yaml <br />
+STEP-8 Create namespace test500 and switch to test500.Download the file from https://github.com/anandpavithran/microshift/test500-project.yaml <br />
 <br />
 **[student@servera ~]$ oc apply -f test500-project.yaml**<br />
 <br />
+<br />
+**[student@servera ~]$ oc config set-context --namespace test500 --current**<br />
+<br />
 STEP-9 Set the SCC to run with anyuid in test500 project and deploy the application.Verify also  <br />
 <br />
-**[student@servera ~]$ oc adm policy add-scc-to-user anyuid -z default**<br />
+**[student@servera ~]$ oc adm policy add-scc-to-user anyuid -z default -n test500**<br />
 <br />
 <br />
 **[student@servera ~]$ oc create deployment test5 --image quay.io/anandpavithran/infosys:no**<br />
