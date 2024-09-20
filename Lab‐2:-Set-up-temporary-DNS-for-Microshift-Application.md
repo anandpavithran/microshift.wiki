@@ -19,5 +19,7 @@ STEP-4 Start and enable the service. <br />
 <br />
 STEP-5 Add nameserver to /etc/resolv.conf(temporary in this case,if restarted, need to add again) <br />
 <br />
+**[student@servera ~]$ sudo chattr -i /etc/resolv.conf**<br />
+<br />
 **[student@servera ~]$ sudo sed -i '1i nameserver 127.0.0.1' /etc/resolv.conf**<br />
 <br />
