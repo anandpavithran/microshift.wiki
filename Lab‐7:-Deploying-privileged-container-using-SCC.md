@@ -23,7 +23,7 @@ STEP-6 Inspect the resoucrces. <br />
 **[student@servera ~]$ oc describe pod test5-xxxxx**|grep scc<br />
 <br />
 <br />
-**[student@servera ~]$ oc describe replicaset/test5-xxxx | grep scc **<br />
+**[student@servera ~]$ oc describe replicaset/test5-xxxx | grep scc**<br />
 <br />
 STEP-7 Take the backup of namespace test500 for comparing and delete the namespace. <br />
 <br />
@@ -54,6 +54,8 @@ STEP-10 Enter the pod and execute 'id' command.  <br />
 **[student@servera ~]$ oc rsh test5-xxx**<br />
 <br />
 **sh-4.4$ id**<br />
+**sh-4.4$ exit**<br />
+**sh-4.4$ exit**<br />
 <br />
 STEP-11 Delete the namespace test500.  <br />
 <br />
