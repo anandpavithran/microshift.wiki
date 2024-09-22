@@ -32,7 +32,7 @@ STEP-7 Take the backup of namespace test500 for comparing and delete the namespa
 <br />
 **[student@servera ~]$ oc delete namepspace test500**<br />
 <br />
-STEP-8 Create namespace test500 and switch to test500.Download the file from https://github.com/anandpavithran/microshift/test500-project.yaml <br />
+STEP-8 Create namespace test500 and switch to test500.Download the file from https://github.com/anandpavithran/microshift/blob/main/test500-project.yaml <br />
 <br />
 **[student@servera ~]$ oc apply -f test500-project.yaml**<br />
 <br />
