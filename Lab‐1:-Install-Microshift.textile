@@ -1,6 +1,6 @@
 ### Access the RH134 Workstation.<br /> 
 <br />
-### Open firefox and download the file (microshiftrepo.tar) from the following link[in WORKSTATION].  <br /> 
+### Open firefox and download the file (microshiftrepo.tar) (use download ICON) from the following link[in WORKSTATION].  <br /> 
 <br />
 https://drive.google.com/file/d/1k3fODGbKbrzkgf_i7jQy8hkeEc6LJCol/view?usp=sharing <br /> 
 <br />
