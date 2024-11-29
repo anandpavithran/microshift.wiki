@@ -47,6 +47,9 @@ STEP-9 Set the SCC to run with anyuid in test500 project and deploy the applicat
 **[student@servera ~]$ oc create deployment test5 --image quay.io/anandpavithran/infosys:no**<br />
 <br />
 <br />
+**[student@servera ~]$ oc get pod**<br />
+<br />
+<br />
 **[student@servera ~]$ oc describe pod test5-xxxx | grep scc**<br />
 <br />
 STEP-10 Enter the pod and execute 'id' command.  <br />
