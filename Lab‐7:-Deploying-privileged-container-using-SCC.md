@@ -56,6 +56,7 @@ STEP-10 Enter the pod and execute 'id' command.  <br />
 **sh-4.4$ id**<br />
 **sh-4.4$ exit**<br />
 **sh-4.4$ exit**<br />
+Output: Verify the container is running as root user.
 <br />
 STEP-11 Delete the namespace test500.  <br />
 <br />
