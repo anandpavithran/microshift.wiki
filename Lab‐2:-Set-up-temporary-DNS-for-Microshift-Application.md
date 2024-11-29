@@ -23,3 +23,6 @@ STEP-5 Add nameserver to /etc/resolv.conf(temporary in this case,if restarted, n
 <br />
 **[student@servera ~]$ sudo sed -i '1i nameserver 127.0.0.1' /etc/resolv.conf**<br />
 <br />
+<br />
+**[student@servera ~]$ dig YOURNAME.apps.example.com**<br />
+<br />
