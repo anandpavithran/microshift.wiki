@@ -78,4 +78,5 @@ https://github.com/anandpavithran/microshift/blob/main/lvmd.yaml<br />
 <br />
 **[student@servera ~]$ sudo chown student:student ~/.kube/config**<br />
 <br />
+Listing pods in all namepsaces
 **[student@servera ~]$ oc get pod -A**<br />
