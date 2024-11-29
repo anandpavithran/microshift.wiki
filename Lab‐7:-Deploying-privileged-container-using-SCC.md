@@ -27,7 +27,7 @@ STEP-6 Inspect the resoucrces. <br />
 <br />
 STEP-7 Take the backup of namespace test500 for comparing and delete the namespace. <br />
 <br />
-**[student@servera ~]$ oc get namespace test500 -o yaml > test500-project.yaml**<br />
+**[student@servera ~]$ oc get namespace test500 -o yaml > test500-project-not-working.yaml**<br />
 <br />
 <br />
 **[student@servera ~]$ oc delete namespace test500**<br />
