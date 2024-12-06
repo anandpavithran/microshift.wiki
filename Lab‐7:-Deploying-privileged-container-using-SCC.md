@@ -22,9 +22,7 @@ STEP-6 Inspect the resoucrces. <br />
 <br />
 **[student@servera ~]$ oc describe pod test5-xxxxx**|grep scc<br />
 <br />
-<br />
-**[student@servera ~]$ oc describe replicaset/test5-xxxx | grep scc**<br />
-<br />
+
 STEP-7 Take the backup of namespace test500 for comparing and delete the namespace. <br />
 <br />
 **[student@servera ~]$ oc get namespace test500 -o yaml > test500-project-not-working.yaml**<br />
